@@ -4,12 +4,13 @@ from colorama import Fore, init
 init(autoreset=True)
 
 dest={
-    'beaches':['maldives,','bali','grace bay'],
-    'cities':['Tokyo','New York','Paris'],
+    'beaches':['maldives,','bali','grace bay','ipanema beach','pink sand beach'],
+    'cities':['Tokyo','New York','Paris','Kaduna'],
 }
 jokes=[
     'What do you call a bee in America?,USB',
     'Why did the computer go to the doctor?,Because it had a virus',
+    'Why did the bicycle fall over?,Because it was two-tired',
 ]
 
 def clean(text):
